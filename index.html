@@ -592,6 +592,20 @@ footer .wrap{padding-bottom:calc(22px + 64px)}
 .mus-head p{margin:0;font-size:.95rem}
 .mus-head a{color:#E3B866}
 .hero-music iframe{border-radius:12px;display:block}
+/* accesos a Entre Nosotros */
+.en-nav{display:inline-flex;flex:none;width:44px;height:44px;align-items:center;justify-content:center;border-radius:10px;border:1px solid rgba(242,235,219,.35);color:var(--cream)}
+.en-nav img{width:28px;height:28px;border-radius:7px;display:block}.en-nav.ig svg{width:22px;height:22px}
+.en-nav:hover{border-color:var(--cream)}
+@media (max-width:560px){.en-nav{display:none}}
+.en-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.en-chip{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;font-size:.92rem;transition:transform .2s}
+.en-chip:hover{transform:translateY(-2px)}
+.en-chip img{width:30px;height:30px;border-radius:8px;flex:none}
+.en-chip b{color:var(--accent)}
+.en-chip.dark{background:rgba(255,255,255,.08);border-color:rgba(242,235,219,.3);color:var(--cream)}
+.en-chip.dark b{color:#E3B866}
+.igi{width:30px;height:30px;border-radius:8px;flex:none;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#F2A65A,#C13584 55%,#5851DB)}
+.igi svg{width:18px;height:18px}.igi.big{width:36px;height:36px}
 .search-btn{background:none;border:1px solid rgba(242,235,219,.35);color:var(--cream);border-radius:10px;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
 .search-btn svg{width:19px;height:19px}
 .search-btn:hover{border-color:var(--cream)}
@@ -673,6 +687,9 @@ footer .wrap{padding-bottom:calc(22px + 64px)}
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <a class="cta-mini" href="https://wa.me/5493416601847?text=Hola%20Eric%2C%20quisiera%20consultar%20por%20acompa%C3%B1amiento%20en%20psicooncolog%C3%ADa." target="_blank" rel="noopener">Consultar</a>
+    <a class="en-nav" href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener" aria-label="Ir a Entre Nosotros" title="Entre Nosotros"><img src="espacios/en.svg" alt="" width="30" height="30"></a>
+    <a class="en-nav" href="https://entre-nosotros-web.vercel.app/guia/herramientas-de-regulacion/" target="_blank" rel="noopener" aria-label="Herramientas para regular las emociones" title="Herramientas para regular las emociones"><img src="espacios/herramientas.svg" alt="" width="30" height="30"></a>
+    <a class="en-nav ig" href="https://www.instagram.com/entrenosotros.psicoterapia/" target="_blank" rel="noopener" aria-label="Instagram de Entre Nosotros" title="Instagram de Entre Nosotros"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a>
     <button class="search-btn" id="search-btn" type="button" aria-label="Buscar en el sitio" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
@@ -681,6 +698,9 @@ footer .wrap{padding-bottom:calc(22px + 64px)}
   <div class="mobile-menu" id="mobile-menu" hidden>
     <div class="wrap">
       <ul>
+        <li><a href="https://entre-nosotros-web.vercel.app/guia/herramientas-de-regulacion/" target="_blank" rel="noopener">Herramientas para regular las emociones ↗</a></li>
+        <li><a href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener">Entre Nosotros ↗</a></li>
+        <li><a href="https://www.instagram.com/entrenosotros.psicoterapia/" target="_blank" rel="noopener">Instagram de Entre Nosotros ↗</a></li>
         <li><a href="#psicooncologia">Psicooncología</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#equipos">Equipos de salud</a></li>
         <li><a href="#quien-soy">Quién soy</a></li>
         <li><a href="#recursos">Recursos</a></li>
@@ -708,6 +728,7 @@ footer .wrap{padding-bottom:calc(22px + 64px)}
         <a class="btn btn-ghost" href="#psicooncologia">Conocer el espacio</a>
       </div>
       <p class="meta">Eric Terlecki · Lic. en Psicología · Esp. en Psicoterapia Clínica · Mg. en Psicooncología · Mat. Nro. 4331</p>
+      <div class="en-chips"><a class="en-chip dark" href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/en.svg" alt="" width="30" height="30"><span>Un espacio hermano de <b>Entre Nosotros</b></span></a><a class="en-chip dark" href="https://entre-nosotros-web.vercel.app/guia/herramientas-de-regulacion/" target="_blank" rel="noopener"><img src="espacios/herramientas.svg" alt="" width="30" height="30"><span><b>Herramientas</b> para regular las emociones</span></a><a class="en-chip dark" href="https://www.instagram.com/entrenosotros.psicoterapia/" target="_blank" rel="noopener"><span class="igi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></span><span>Instagram de <b>Entre Nosotros</b></span></a></div>
       <div class="hero-music">
         <div class="mus-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><p>Si quieres, recorre el sitio con <b>piano tranquilo</b> de fondo.</p></div>
         <iframe title="Piano tranquilo en Spotify" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4sWSpwq3LiO?utm_source=generator&amp;theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -1336,7 +1357,7 @@ Estoy acá. Sigo adelante.</p></details>
 <footer>
   <div class="esp"><div class="wrap">
     <p class="esp-h">Otros espacios</p>
-    <ul class="esp-list"><li><a href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/en.svg" alt="" width="36" height="36" loading="lazy"><span><b>Entre Nosotros</b><span>Psicoterapia y recursos de psicoeducación</span></span></a></li><li><a href="https://a-tu-lado-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/atl.svg" alt="" width="36" height="36" loading="lazy"><span><b>A tu lado</b><span>Para novios, parejas y matrimonios</span></span></a></li></ul>
+    <ul class="esp-list"><li><a href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/en.svg" alt="" width="36" height="36" loading="lazy"><span><b>Entre Nosotros</b><span>Psicoterapia y recursos de psicoeducación</span></span></a></li><li><a href="https://entre-nosotros-web.vercel.app/guia/herramientas-de-regulacion/" target="_blank" rel="noopener"><img src="espacios/herramientas.svg" alt="" width="36" height="36" loading="lazy"><span><b>Herramientas de regulación</b><span>40 herramientas para regular las emociones</span></span></a></li><li><a href="https://www.instagram.com/entrenosotros.psicoterapia/" target="_blank" rel="noopener"><span class="igi big"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></span><span><b>Instagram de Entre Nosotros</b><span>@entrenosotros.psicoterapia</span></span></a></li><li><a href="https://a-tu-lado-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/atl.svg" alt="" width="36" height="36" loading="lazy"><span><b>A tu lado</b><span>Para novios, parejas y matrimonios</span></span></a></li></ul>
     <p class="legal">Los materiales de este sitio son de libre uso: puedes descargarlos, imprimirlos y compartirlos citando la fuente y sin fines comerciales (licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank" rel="noopener">Creative Commons BY-NC 4.0</a>). Privacidad: lo que escribes en las apps se guarda sólo en tu teléfono y no se envía a ningún servidor, salvo lo que tú decidas compartir. El sitio cuenta las visitas de forma anónima, sin cookies. Para imprimir y difundir: <a href="imprimir/afiche.pdf" download>afiche A4</a> y <a href="imprimir/tarjetas.pdf" download>tarjetas para recortar</a>, con código QR.</p>
   </div></div>
   
